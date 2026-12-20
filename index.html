@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function() {
+        try {
+          var _origFetch = window.fetch ? window.fetch.bind(window) : undefined;
+          var _currentFetch = _origFetch;
+          Object.defineProperty(window, 'fetch', {
+            get: function() { return _currentFetch; },
+            set: function(fn) { _currentFetch = fn; },
+            configurable: true,
+            enumerable: true
+          });
+        } catch (e) {}
+      })();
+    </script>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){try{w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    }catch(e){console.warn('GTM init skipped', e);}})(window,document,'script','dataLayer','GTM-5XV8PR4C');</script>
+    <!-- End Google Tag Manager -->
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="/isotipo_black.jpg" />
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/isotipo_black.jpg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Museo de la Felicidad Madrid | Entradas y Experiencia Inmersiva (MÜF)</title>
+    
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Museo de la Felicidad Madrid | Entradas y Experiencia Inmersiva (MÜF)" />
+    <meta name="description" content="Descubre el Museo de la Felicidad (MÜF) en Madrid. Un espacio interactivo único con más de 20 experiencias inmersivas, risódromo, realidad virtual y diversión para todas las edades. ¡Reserva tus entradas online!" />
+    <meta name="keywords" content="Museo de la Felicidad, Museo de la Felicidad Madrid, MÜF Madrid, que hacer en Madrid, entradas Museo de la Felicidad, experiencias inmersivas Madrid, museo interactivo Madrid, planes en Madrid con niños" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="Spanish" />
+    <meta name="author" content="Museo de la Felicidad" />
+    <link rel="canonical" href="https://www.museodelafelicidad.com/" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.museodelafelicidad.com/" />
+    <meta property="og:title" content="Museo de la Felicidad Madrid | Entradas y Experiencia Inmersiva" />
+    <meta property="og:description" content="Vive la experiencia inmersiva más divertida de Madrid. Más de 20 instalaciones científicas e interactivas diseñadas para hacerte sonreír." />
+    <meta property="og:image" content="https://www.museodelafelicidad.com/wp-content/uploads/2026/08/Museo-de-la-felicidad-Realidad-Virtual.png" />
+    <meta property="og:site_name" content="Museo de la Felicidad" />
+    <meta property="og:locale" content="es_ES" />
+
+    <!-- Twitter Card -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://www.museodelafelicidad.com/" />
+    <meta property="twitter:title" content="Museo de la Felicidad Madrid | Entradas y Experiencia Inmersiva" />
+    <meta property="twitter:description" content="Vive la experiencia inmersiva más divertida de Madrid. Más de 20 instalaciones científicas e interactivas diseñadas para hacerte sonreír." />
+    <meta property="twitter:image" content="https://www.museodelafelicidad.com/wp-content/uploads/2026/08/Museo-de-la-felicidad-Realidad-Virtual.png" />
+
+    <!-- Schema.org Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["Museum", "TouristAttraction"],
+      "name": "Museo de la Felicidad",
+      "alternateName": "MÜF - Museo de la Felicidad Madrid",
+      "url": "https://www.museodelafelicidad.com/",
+      "logo": "https://centraldecrucerosecuador.com/wp-content/uploads/2026/07/LOGOS-CORPORATIVOS-MUF-2B.png",
+      "image": "https://www.museodelafelicidad.com/wp-content/uploads/2026/08/Museo-de-la-felicidad-Realidad-Virtual.png",
+      "description": "El primer museo dedicado a la felicidad y a las cosas que nos hacen felices. Experiencias inmersivas, risódromo, realidad virtual y laboratorio de sonrisas en pleno centro de Madrid.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Ronda de Valencia 8",
+        "addressLocality": "Madrid",
+        "postalCode": "28012",
+        "addressCountry": "ES"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.4069,
+        "longitude": -3.6983
+      },
+      "priceRange": "€€",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.5",
+        "bestRating": "5",
+        "reviewCount": "4500"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://tickets.museodelafelicidad.com/",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5XV8PR4C"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
